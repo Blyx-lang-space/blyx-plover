@@ -1,10 +1,14 @@
-<img src="assets/logo.png" width="112" height="112" alt="Plover logo">
+<img src="assets/logo.png" width="112" height="112" alt="A sandy plover stands upright with a dark band across its breast.">
 
 # Plover
 
 Gate alerts on error-budget burn in both a short and a long window. This Blyx workflow framework is part of the audit, identity and reliability collection.
 
 A brief burst or stale long-window average can trigger a noisy alert on its own. Require both windows to cross the selected burn threshold. [Google SRE Workbook, alerting on SLOs](https://sre.google/workbook/alerting-on-slos/)
+
+## Editor extension
+
+Install **RahulChaube.blyx-plover** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-plover-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/plover#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-plover-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-plover-starter-0.1.0.zip)
 
 ## Install and run
 
@@ -88,7 +92,7 @@ This release includes identical copies of both library modules so a tagged clone
 
 ## Verification and contributions
 
-The regression suite in [tests.blyx](tests.blyx) checks the example, boundary cases and invalid inputs. Include a short reproducer and your compiler version in [an issue](https://github.com/Rahulchaube1/blyx-plover/issues). The source is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE). The package artwork uses [Lucide icons](https://lucide.dev/license); see [artwork notices](assets/NOTICE.txt).
+The regression suite in [tests.blyx](tests.blyx) checks the example, boundary cases and invalid inputs. Include a short reproducer and your compiler version in [an issue](https://github.com/Rahulchaube1/blyx-plover/issues). The source is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE). The [artwork notice](assets/NOTICE.txt) records credits for earlier editions.
 
 ## Connect with Rahul Chaube
 

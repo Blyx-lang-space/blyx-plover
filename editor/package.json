@@ -1,0 +1,57 @@
+{
+  "name": "blyx-plover",
+  "displayName": "Blyx Plover",
+  "description": "Gate alerts on error-budget burn in both a short and a long window.",
+  "version": "0.1.0",
+  "publisher": "RahulChaube",
+  "license": "(MIT OR Apache-2.0)",
+  "icon": "logo.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "keywords": [
+    "blyx",
+    "plover",
+    "framework"
+  ],
+  "homepage": "https://www.blyx-lang.space/packages/plover",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-plover.git",
+    "directory": "editor"
+  },
+  "bugs": {
+    "url": "https://github.com/Rahulchaube1/blyx-plover/issues"
+  },
+  "extensionDependencies": [
+    "RahulChaube.blyx-language"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets/framework.json"
+      }
+    ],
+    "walkthroughs": [
+      {
+        "id": "plover.start",
+        "title": "Get started with Plover",
+        "description": "Gate alerts on error-budget burn in both a short and a long window.",
+        "steps": [
+          {
+            "id": "run",
+            "title": "Run the Plover example",
+            "description": "Create an empty .blyx file, insert blyx-plover-demo and choose **Blyx: Run File**.\n[Open the documentation](https://www.blyx-lang.space/packages/plover)",
+            "media": {
+              "markdown": "walkthrough.md"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
