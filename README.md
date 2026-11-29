@@ -6,6 +6,9 @@ Gate alerts on error-budget burn in both a short and a long window. This Blyx wo
 
 A brief burst or stale long-window average can trigger a noisy alert on its own. Require both windows to cross the selected burn threshold. [Google SRE Workbook, alerting on SLOs](https://sre.google/workbook/alerting-on-slos/)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-plover](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-plover.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-plover)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-plover** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-plover-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/plover#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-plover-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-plover-starter-0.1.0.zip)
