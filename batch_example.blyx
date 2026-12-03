@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(plover_batch_header());
+    println!(plover_batch_record("2.0\t10.0\t10.0\t100.0\t0.05\t2.0"));
+    println!(plover_batch_record("2.0\t10.0\t5.0\t100.0\t0.05\t2.0"));
+}
