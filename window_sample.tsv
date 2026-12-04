@@ -1,0 +1,3 @@
+trace_id	trigger	allowed	slow_total	slow_bad	fast_total	fast_bad
+request-42	2.0	0.05	100.0	10.0	10.0	2.0
+request-42	2.0	0.05	100.0	5.0	10.0	2.0
