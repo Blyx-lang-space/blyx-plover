@@ -19,4 +19,12 @@ fn main() {
     if args_len(plover_bind_columns("trace_id")) != 0 { process_exit(4); }
     if at(plover_bound_record(binding, "too short"), 0) != -1.0 { process_exit(5); }
     if at(plover_bound_record(args_new(), ""), 0) != -1.0 { process_exit(6); }
+
+    let exported = plover_bind_columns("﻿fast_bad\tfast_total\tslow_bad\tslow_total\tallowed\ttrigger");
+    let clean = plover_bind_columns("fast_bad\tfast_total\tslow_bad\tslow_total\tallowed\ttrigger");
+    if args_len(exported) == 0 || args_join(exported, "|") != args_join(clean, "|") { process_exit(41); }
+    let marked_row = plover_bound_record(exported, "2.0\t10.0\t10.0\t100.0\t0.05\t2.0");
+    if len(marked_row) == 0 || at(marked_row, 0) != 0.0 { process_exit(42); }
+    if args_len(plover_bind_columns("fast_bad\t﻿fast_total\tslow_bad\tslow_total\tallowed\ttrigger")) != 0 { process_exit(43); }
+    if args_len(plover_bind_columns("﻿﻿fast_bad\tfast_total\tslow_bad\tslow_total\tallowed\ttrigger")) != 0 { process_exit(44); }
 }
